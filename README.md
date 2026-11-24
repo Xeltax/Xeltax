@@ -11,7 +11,7 @@
   ### A propos
 
   - Developpeur Full-Stack TypeScript / React / Node.js
-  - Background scripting FiveM (ESX, OX ecosystem) — open-source contributor
+  - Background scripting FiveM (ESX, OX ecosystem) open-source contributor
   - Game dev FiveM (Lua)
 
    ### Stack technique
